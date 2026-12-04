@@ -1,8 +1,8 @@
 === Spectra One ===
 Contributors: brainstormforce
 Requires at least: 6.1
-Tested up to: 7.1
-Stable tag: 1.2.6
+Tested up to: 7.2
+Stable tag: 1.2.7
 Requires PHP: 7.4
 License: GPL-2.0-or-later
 Tags: full-site-editing, blog, theme-options, rtl-language-support, full-width-template
@@ -12,6 +12,8 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 == Description ==
 
 Spectra One is a beautiful and modern WordPress theme built with the Full Site Editing (FSE) feature. It's a versatile theme that can be used for blogs, portfolios, businesses, and more. Spectra One comes with a sleek and professional design that will make your website stand out from the crowd.
+
+Spectra One is multilingual ready and tested with WPML, so you can translate your pages, menus and template parts. See the WPML compatibility listing: https://wpml.org/theme/spectra-one/
 
 
 == Installation ==
@@ -130,6 +132,11 @@ https://wpspectra.com/wp-content/uploads/2023/07/avatar-square-4.jpg
 © Copyright Spectra One 2023, Spectra.
 
 == Changelog ==
+
+= 1.2.7 =
+* Improvement: Compatibility with WordPress 7.2.
+* Improvement: Compatibility with WPML 5.0. Added wpml-config.xml so per-page display settings (hide header/footer, sticky and transparent header) copy to translated pages.
+* Fix: Navigation links using {site_url} produced a double slash in the URL on translated pages when a multilingual plugin such as WPML is active.
 
 = 1.2.6 =
 * Improvement: Compatibility with WordPress 7.1.

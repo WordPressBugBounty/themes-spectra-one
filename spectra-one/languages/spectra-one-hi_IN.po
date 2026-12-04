@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: gpt-po v1.2.1\n"
+"Last-Translator: gpt-po v1.2.3\n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -126,8 +126,8 @@ msgstr "गोल"
 msgid "Wide Thin Line"
 msgstr "चौड़ी पतली रेखा"
 
-#: inc/extensions/admin-bar.php:61
-#: inc/extensions/admin-bar.php:64
+#: inc/extensions/admin-bar.php:56
+#: inc/extensions/admin-bar.php:71
 msgid "Edit template"
 msgstr "टेम्पलेट संपादित करें"
 
@@ -2066,6 +2066,20 @@ msgstr "पैटर्न \"%s\" में कोई प्रतिस्थ�
 msgid "The global styles post exists but its content is not readable JSON — refusing to write over it."
 msgstr "वैश्विक शैलियों का पोस्ट मौजूद है लेकिन इसकी सामग्री पढ़ने योग्य JSON नहीं है - इसे अधिलेखित करने से इनकार किया जा रहा है।"
 
+#: inc/abilities/theme/list-hooks.php:211
+msgid "Controls whether a specific Spectra One ability is publicly exposed to clients. Seeds the defaults of the REST and MCP exposure filters, so returning false hides the ability everywhere unless a per-channel filter overrides it. Receives the ability ID and instance as additional parameters."
+msgstr "नियंत्रित करता है कि क्या एक विशिष्ट स्पेक्ट्रा वन क्षमता ग्राहकों के लिए सार्वजनिक रूप से प्रदर्शित की जाती है। REST और MCP एक्सपोजर फ़िल्टर के डिफ़ॉल्ट को बीज देता है, इसलिए false लौटाने पर यह क्षमता हर जगह छिप जाती है जब तक कि एक चैनल-विशिष्ट फ़िल्टर इसे ओवरराइड नहीं करता। अतिरिक्त पैरामीटर के रूप में क्षमता ID और उदाहरण प्राप्त करता है।"
+
+#: src/extensions/editor/title.js:171
+#: src/extensions/editor/title.js:183
+msgid "Enable Title"
+msgstr "शीर्षक सक्षम करें"
+
+#: src/extensions/editor/title.js:172
+#: src/extensions/editor/title.js:184
+msgid "Disable Title"
+msgstr "शीर्षक अक्षम करें"
+
 #: patterns/alternate-image-text.php
 msgctxt "Pattern title"
 msgid "Alternate image text"
@@ -2866,17 +2880,3 @@ msgstr "फुटर"
 msgctxt "Template part name"
 msgid "Sidebar"
 msgstr "साइडबार"
-
-#: inc/abilities/theme/list-hooks.php:211
-msgid "Controls whether a specific Spectra One ability is publicly exposed to clients. Seeds the defaults of the REST and MCP exposure filters, so returning false hides the ability everywhere unless a per-channel filter overrides it. Receives the ability ID and instance as additional parameters."
-msgstr ""
-
-#: src/extensions/editor/title.js:171
-#: src/extensions/editor/title.js:183
-msgid "Enable Title"
-msgstr ""
-
-#: src/extensions/editor/title.js:172
-#: src/extensions/editor/title.js:184
-msgid "Disable Title"
-msgstr ""

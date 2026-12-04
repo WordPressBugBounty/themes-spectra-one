@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: gpt-po v1.2.1\n"
+"Last-Translator: gpt-po v1.2.3\n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -126,8 +126,8 @@ msgstr "药丸"
 msgid "Wide Thin Line"
 msgstr "宽细线"
 
-#: inc/extensions/admin-bar.php:61
-#: inc/extensions/admin-bar.php:64
+#: inc/extensions/admin-bar.php:56
+#: inc/extensions/admin-bar.php:71
 msgid "Edit template"
 msgstr "编辑模板"
 
@@ -2040,7 +2040,7 @@ msgstr "导航"
 #: inc/abilities/settings/update-template-part.php:160
 #, php-format
 msgid "The %s template part carries content this ability does not recognize as a switchable pattern reference (imported, user-edited, or drifted from the shipped pattern copy — e.g. after a locale change or theme update) — switching patterns would overwrite it."
-msgstr " %s 模板部分包含此功能无法识别为可切换模式引用的内容（导入的、用户编辑的或从出厂模式副本漂移的——例如在区域更改或主题更新后）——切换模式将覆盖它。"
+msgstr "%s 模板部分包含此功能无法识别为可切换模式引用的内容（导入的、用户编辑的或从出厂模式副本漂移的——例如在区域更改或主题更新后）——切换模式将覆盖它。"
 
 #: inc/abilities/settings/update-template-part.php:161
 msgid "Edit the template part's blocks directly instead of switching patterns."
@@ -2065,6 +2065,20 @@ msgstr "模式 \"%s\" 没有可替换的 logo 图像（site-logo-img 标记）�
 #: inc/abilities/traits/global-styles.php:64
 msgid "The global styles post exists but its content is not readable JSON — refusing to write over it."
 msgstr "全局样式帖子存在，但其内容不是可读的 JSON——拒绝覆盖它。"
+
+#: inc/abilities/theme/list-hooks.php:211
+msgid "Controls whether a specific Spectra One ability is publicly exposed to clients. Seeds the defaults of the REST and MCP exposure filters, so returning false hides the ability everywhere unless a per-channel filter overrides it. Receives the ability ID and instance as additional parameters."
+msgstr "控制特定 Spectra One 能力是否公开暴露给客户端。为 REST 和 MCP 暴露过滤器的默认值提供种子，因此返回 false 会在任何地方隐藏该能力，除非每个通道过滤器覆盖它。接收能力 ID 和实例作为附加参数。"
+
+#: src/extensions/editor/title.js:171
+#: src/extensions/editor/title.js:183
+msgid "Enable Title"
+msgstr "启用标题"
+
+#: src/extensions/editor/title.js:172
+#: src/extensions/editor/title.js:184
+msgid "Disable Title"
+msgstr "禁用标题"
 
 #: patterns/alternate-image-text.php
 msgctxt "Pattern title"
@@ -2866,17 +2880,3 @@ msgstr "页脚"
 msgctxt "Template part name"
 msgid "Sidebar"
 msgstr "侧边栏"
-
-#: inc/abilities/theme/list-hooks.php:211
-msgid "Controls whether a specific Spectra One ability is publicly exposed to clients. Seeds the defaults of the REST and MCP exposure filters, so returning false hides the ability everywhere unless a per-channel filter overrides it. Receives the ability ID and instance as additional parameters."
-msgstr ""
-
-#: src/extensions/editor/title.js:171
-#: src/extensions/editor/title.js:183
-msgid "Enable Title"
-msgstr ""
-
-#: src/extensions/editor/title.js:172
-#: src/extensions/editor/title.js:184
-msgid "Disable Title"
-msgstr ""

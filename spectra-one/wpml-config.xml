@@ -1,0 +1,9 @@
+<wpml-config>
+	<custom-fields>
+		<custom-field action="copy">_swt_meta_header_display</custom-field>
+		<custom-field action="copy">_swt_meta_footer_display</custom-field>
+		<custom-field action="copy">_swt_meta_site_title_display</custom-field>
+		<custom-field action="copy">_swt_meta_sticky_header</custom-field>
+		<custom-field action="copy">_swt_meta_transparent_header</custom-field>
+	</custom-fields>
+</wpml-config>

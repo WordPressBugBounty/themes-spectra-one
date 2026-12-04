@@ -29,7 +29,8 @@ function render_dynamic_variables( string $block_content, array $block ): string
 
 	if ( isset( $block['blockName'] ) && ( 'core/navigation-submenu' === $block['blockName'] || 'core/navigation-link' === $block['blockName'] ) && get_home_url() ) {
 
-		$home_url              = preg_replace( '(^https?://)', '', home_url() );
+		// Multilingual plugins such as WPML return a language home URL with a trailing slash ( e.g. example.com/es/ ), which would double the slash in the replaced link.
+		$home_url              = preg_replace( '(^https?://)', '', untrailingslashit( home_url() ) );
 		$shortcode_label       = array( '{site_url}' );
 		$shortcode_label_value = array( $home_url );
 
